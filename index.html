@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pupifer — Lil Pup Lucifer</title>
+<meta name="description" content="Pupifer — Lil Pup Lucifer, the fallen angel of chaos &amp; instigation. Events, stores, socials and more.">
+<meta name="theme-color" content="#0e0b12">
+<link rel="canonical" href="https://pupifer.dog/">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/pupifer.webp" as="image" type="image/webp">
+<link rel="preload" href="/assets/fonts/wonderful-fonty-cure.woff" as="font" type="font/woff" crossorigin>
+
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Pupifer">
+<meta property="og:title" content="Pupifer — Lil Pup Lucifer">
+<meta property="og:description" content="The fallen angel of chaos &amp; instigation. Events, stores, socials and more.">
+<meta property="og:url" content="https://pupifer.dog/">
+<meta property="og:image" content="https://pupifer.dog/assets/og-4.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="copyright" content="© 2026 Pupifer's Paddles LLC. All rights reserved.">
+<meta name="twitter:site" content="@pupifer">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Pupifer",
+  "alternateName": "Lil Pup Lucifer",
+  "url": "https://pupifer.dog/",
+  "image": "https://pupifer.dog/assets/pupifer.jpg",
+  "email": "mailto:pupifer@pupifer.com",
+  "description": "The fallen angel of chaos & instigation.",
+  "copyrightHolder": { "@type": "Organization", "name": "Pupifer's Paddles LLC" },
+  "copyrightYear": 2026,
+  "sameAs": [
+    "https://www.instagram.com/pupifer.dog",
+    "https://bsky.app/profile/pupifer.dog",
+    "https://x.com/pupifer",
+    "https://t.me/pupifer_dog",
+    "https://cults3d.com/en/users/pupifer/3d-models",
+    "https://kink.pupifer.com"
+  ]
+}
+</script>
+
+<style>
+  :root {
+    --bg: #0e0b12;
+    --bg-2: #16111c;
+    --card: rgba(255,255,255,.045);
+    --card-hover: rgba(255,255,255,.09);
+    --line: rgba(255,255,255,.09);
+    --text: #f6f1f7;
+    --muted: #a69cae;
+    --coral: #ff4f6d;
+    --lime: #c4f53a;
+    --radius: 16px;
+  }
+  @font-face {
+    font-family: "Wonderful Fonty Cure";
+    src: url("/assets/fonts/wonderful-fonty-cure.woff") format("woff");
+    font-display: swap;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; overflow-x: clip; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.45 ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  /* background glow */
+  body::before {
+    content: "";
+    position: fixed; inset: -20vmax;
+    background:
+      radial-gradient(40vmax 40vmax at 15% 0%, rgba(255,79,109,.28), transparent 60%),
+      radial-gradient(35vmax 35vmax at 90% 25%, rgba(196,245,58,.16), transparent 60%),
+      radial-gradient(45vmax 45vmax at 50% 110%, rgba(255,79,109,.18), transparent 60%);
+    filter: blur(10px);
+    z-index: -1;
+    animation: drift 22s ease-in-out infinite alternate;
+  }
+  @keyframes drift { to { transform: translate3d(3vmax, -2vmax, 0) rotate(6deg); } }
+
+  main {
+    max-width: 560px;
+    margin: 0 auto;
+    padding: calc(48px + env(safe-area-inset-top)) 20px calc(40px + env(safe-area-inset-bottom));
+  }
+
+  /* header */
+  header { text-align: center; margin-bottom: 32px; }
+  .avatar-wrap {
+    position: relative;
+    width: 128px; height: 128px;
+    margin: 0 auto 18px;
+  }
+  .avatar-wrap::before {           /* halo — fallen angel */
+    content: "";
+    position: absolute; left: 50%; top: -14px;
+    width: 92px; height: 20px;
+    transform: translateX(-50%) rotate(-8deg);
+    border: 3px solid var(--lime);
+    border-radius: 50%;
+    box-shadow: 0 0 14px rgba(196,245,58,.7), inset 0 0 8px rgba(196,245,58,.5);
+    animation: halo 4s ease-in-out infinite;
+  }
+  @keyframes halo { 50% { transform: translateX(-50%) translateY(-4px) rotate(-12deg); } }
+  .avatar {
+    width: 128px; height: 128px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--coral);
+    box-shadow: 0 0 0 6px rgba(255,79,109,.15), 0 12px 40px rgba(255,79,109,.35);
+    display: block;
+  }
+  h1 {
+    margin: 0;
+    font-family: "Wonderful Fonty Cure", ui-rounded, system-ui, sans-serif;
+    font-size: 3rem;
+    line-height: 1.15;
+    font-weight: 400;
+    letter-spacing: .01em;
+    text-transform: uppercase;
+  }
+  h1 span {
+    background: linear-gradient(90deg, var(--coral), #ff8a5c 45%, var(--lime));
+    -webkit-background-clip: text; background-clip: text;
+    color: transparent;
+  }
+  .tagline { margin: 6px auto 0; color: var(--muted); max-width: 32ch; }
+
+  .quick {
+    display: flex; justify-content: center; gap: 10px;
+    margin-top: 18px;
+  }
+  .quick a {
+    width: 44px; height: 44px;
+    display: grid; place-items: center;
+    border-radius: 50%;
+    background: var(--card);
+    border: 1px solid var(--line);
+    color: var(--text);
+    transition: transform .15s, background .15s, color .15s;
+  }
+  .quick a:hover, .quick a:focus-visible { background: var(--coral); color: #fff; transform: translateY(-2px); }
+  .quick svg { width: 20px; height: 20px; }
+
+  /* sections */
+  section { margin-top: 28px; }
+  h2 {
+    margin: 0 0 10px 4px;
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: flex; align-items: center; gap: 8px;
+  }
+  h2::before {
+    content: ""; width: 8px; height: 8px; border-radius: 50%;
+    background: var(--coral); box-shadow: 0 0 10px var(--coral);
+  }
+  ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+
+  .link {
+    display: flex; align-items: center; gap: 14px;
+    padding: 12px 14px;
+    min-height: 64px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    color: inherit; text-decoration: none;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    transition: transform .15s ease, background .15s ease, border-color .15s ease;
+  }
+  .link:hover, .link:focus-visible {
+    background: var(--card-hover);
+    border-color: rgba(255,79,109,.55);
+    transform: translateY(-2px);
+    outline: none;
+  }
+  .link:active { transform: translateY(0) scale(.99); }
+  .ico {
+    flex: none;
+    width: 40px; height: 40px;
+    border-radius: 12px;
+    display: grid; place-items: center;
+    background: linear-gradient(140deg, rgba(255,79,109,.22), rgba(255,79,109,.06));
+    color: var(--coral);
+  }
+  .ico.lime { background: linear-gradient(140deg, rgba(196,245,58,.22), rgba(196,245,58,.05)); color: var(--lime); }
+  .ico svg { width: 22px; height: 22px; }
+  .txt { flex: 1; min-width: 0; }
+  .t { display: block; font-weight: 650; }
+  .s { display: block; font-size: .85rem; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .arrow { flex: none; color: var(--muted); opacity: .6; transition: transform .15s, opacity .15s; }
+  .link:hover .arrow { transform: translateX(3px); opacity: 1; color: var(--coral); }
+  .pill {
+    display: inline-block; margin-left: 6px;
+    padding: 1px 7px; border-radius: 999px;
+    font-size: .68rem; font-weight: 800; letter-spacing: .04em;
+    vertical-align: 2px;
+    background: var(--coral); color: #fff;
+  }
+
+  .featured .link {
+    min-height: 76px;
+    border-color: rgba(196,245,58,.35);
+    background: linear-gradient(120deg, rgba(196,245,58,.10), rgba(255,79,109,.08));
+  }
+
+  /* expanders: native details/summary, no JS */
+  details > summary { list-style: none; cursor: pointer; }
+  details > summary::-webkit-details-marker { display: none; }
+  details > summary:focus-visible { outline: none; }
+  .exp-sum {
+    display: flex; align-items: center; gap: 14px;
+    padding: 12px 14px; min-height: 64px;
+    background: var(--card);
+    border: 1px dashed rgba(255,255,255,.18);
+    border-radius: var(--radius);
+    transition: background .15s, border-color .15s, box-shadow .15s;
+  }
+  summary:hover .exp-sum, summary:focus-visible .exp-sum { background: var(--card-hover); border-color: rgba(255,79,109,.55); }
+  details[open] > summary .exp-sum { border-style: solid; }
+  .chev { flex: none; color: var(--muted); transition: transform .2s ease; }
+  details[open] .chev { transform: rotate(90deg); color: var(--coral); }
+  .exp-body { padding-top: 10px; }
+  details[open] .exp-body { animation: reveal .25s ease; }
+  @keyframes reveal { from { opacity: 0; transform: translateY(-6px); } }
+
+  .nsfw .exp-sum {
+    border: 1px solid rgba(255,79,109,.6);
+    background: linear-gradient(120deg, rgba(255,79,109,.20), rgba(120,20,40,.20));
+    box-shadow: 0 0 24px rgba(255,79,109,.15);
+  }
+  .nsfw summary:hover .exp-sum { box-shadow: 0 0 34px rgba(255,79,109,.4); }
+  .nsfw summary .ico { background: var(--coral); color: #fff; font-weight: 900; font-size: .85rem; }
+  .nsfw summary .s { white-space: normal; }
+
+  footer {
+    margin-top: 44px;
+    text-align: center;
+    font-size: .8rem;
+    color: var(--muted);
+  }
+  footer a { color: var(--muted); }
+  footer p { margin: 0 0 8px; }
+  footer .legal { font-size: .72rem; line-height: 1.5; opacity: .8; max-width: 44ch; margin: 0 auto; }
+  .r { font-size: .55em; line-height: 0; vertical-align: super; margin-left: 1px; font-weight: 600; }
+  h1 .r { font-size: .4em; vertical-align: 1.1em; }
+  h2 .r { font-size: .8em; letter-spacing: 0; }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before { animation: none !important; transition: none !important; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="avatar-wrap">
+      <picture>
+        <source srcset="/assets/pupifer.webp" type="image/webp">
+        <img class="avatar" src="/assets/pupifer.jpg" alt="Pupifer in a coral and lime pup hood with yellow sunglasses" width="128" height="128">
+      </picture>
+    </div>
+    <h1><span>Pupifer<sup class="r">®</sup></span></h1>
+    <p class="tagline">Lil Pup Lucifer, the fallen angel of chaos &amp; instigation.</p>
+
+    <nav class="quick" aria-label="Quick links">
+      <a href="https://www.instagram.com/pupifer.dog" aria-label="Instagram" rel="me noopener" target="_blank">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a href="https://t.me/pupifer_dog" aria-label="Telegram" rel="me noopener" target="_blank">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M21 4 3 11l6 2 2 6 3-4 5 4z"/><path d="m9 13 8-6"/></svg>
+      </a>
+      <a href="https://x.com/pupifer" aria-label="X" rel="me noopener" target="_blank">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 4l16 16M20 4 4 20"/></svg>
+      </a>
+      <a href="mailto:pupifer@pupifer.com" aria-label="Email">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+      </a>
+    </nav>
+  </header>
+
+  <!-- EVENTS -->
+  <section class="featured" aria-labelledby="events">
+    <h2 id="events">Events</h2>
+    <ul>
+      <li>
+        <a class="link" href="https://baddogparty.com" target="_blank" rel="noopener">
+          <span class="ico lime"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M5.6 5.6l2.1 2.1M3 12h3M18.4 5.6l-2.1 2.1M21 12h-3"/><path d="M6 21l4-10 7 7z"/></svg></span>
+          <span class="txt"><span class="t">BAD DOG<sup class="r">®</sup> <span class="pill">21+</span></span><span class="s">baddogparty.com</span></span>
+          <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"/></svg>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <!-- STORES -->
+  <section aria-labelledby="stores">
+    <h2 id="stores">Stores</h2>
+    <ul>
+      <li>
+        <a class="link" href="https://kink.pupifer.com" target="_blank" rel="noopener">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg></span>
+          <span class="txt"><span class="t">Pupifer<sup class="r">®</sup>'s Kink Wonderland</span><span class="s">Custom tags, gear &amp; apparel</span></span>
+          <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"/></svg>
+        </a>
+      </li>
+      <li>
+        <details>
+          <summary>
+            <span class="exp-sum">
+              <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+              <span class="txt"><span class="t">More stores</span><span class="s">Amazon · Cults 3D</span></span>
+              <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"/></svg>
+            </span>
+          </summary>
+          <ul class="exp-body">
+            <li>
+              <a class="link" href="https://www.amazon.com/stores/Pupifers/page/C62723F1-A8AC-4899-BF76-71F7F9EFB70F" target="_blank" rel="noopener">
+                <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M3 4h2l2.5 11h11L21 7H6.2"/></svg></span>
+                <span class="txt"><span class="t">Pupifer<sup class="r">®</sup>'s on Amazon</span><span class="s">Amazon storefront</span></span>
+                <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="link" href="https://cults3d.com/en/users/pupifer/3d-models" target="_blank" rel="noopener">
+                <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2 21 7v10l-9 5-9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg></span>
+                <span class="txt"><span class="t">Cults 3D</span><span class="s">Printable 3D models</span></span>
+                <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"/></svg>
+              </a>
+            </li>
+          </ul>
+        </details>
+      </li>
+    </ul>
+  </section>
+
+  <!-- SOCIALS -->
+  <section aria-labelledby="socials">
+    <h2 id="socials">Socials</h2>
+    <ul>
+      <li>
+        <a class="link" href="https://www.instagram.com/pupifer.dog" target="_blank" rel="me noopener">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span>
+          <span class="txt"><span class="t">Instagram</span><span class="s">@pupifer.dog</span></span>
+          <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"/></svg>
+        </a>
+      </li>
+      <li>
+        <a class="link" href="https://t.me/pupifer_dog" target="_blank" rel="me noopener">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M21 4 3 11l6 2 2 6 3-4 5 4z"/><path d="m9 13 8-6"/></svg></span>
+          <span class="txt"><span class="t">Telegram</span><span class="s">@pupifer_dog</span></span>
+          <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"/></svg>
+        </a>
+      </li>
+      <li>
+        <details class="nsfw">
+          <summary>
+            <span class="exp-sum">
+              <span class="ico">18+</span>
+              <span class="txt"><span class="t">After dark 😈</span><span class="s">You must be 18+ to open this. Only if you dare.</span></span>
+              <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"/></svg>
+            </span>
+          </summary>
+          <ul class="exp-body">
+            <li>
+              <a class="link" href="https://bsky.app/profile/pupifer.dog" target="_blank" rel="me noopener">
+                <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 11C10 7 6.5 4 4 4c-1.5 0-1.5 2-1 5s3 4 6 3.5C6 13 5 15.5 7 17.5S11 18 12 14c1 4 3 5.5 5 3.5s1-4.5-2-5c3 .5 5.5-.5 6-3.5s.5-5-1-5c-2.5 0-6 3-8 7z"/></svg></span>
+                <span class="txt"><span class="t">Bluesky <span class="pill">18+</span></span><span class="s">@pupifer.dog · X rated</span></span>
+                <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="link" href="https://x.com/pupifer" target="_blank" rel="me noopener">
+                <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 5l14 14M19 5 5 19"/></svg></span>
+                <span class="txt"><span class="t">X</span><span class="s">@pupifer · 🔜 Folsom SF, RU5H Cruise, Dreamstate</span></span>
+                <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="link" href="https://www.recon.com/view_profile.aspx?id=3830962" target="_blank" rel="noopener">
+                <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.5 4.5-7 8-7s7 2.5 8 7"/></svg></span>
+                <span class="txt"><span class="t">Recon <span class="pill">18+</span></span><span class="s">Profile</span></span>
+                <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="link" href="https://sniffies.com/profile/5e4a349da08d3812b1e3c038/me" target="_blank" rel="noopener">
+                <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span>
+                <span class="txt"><span class="t">Sniffies <span class="pill">18+</span></span><span class="s">Profile</span></span>
+                <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"/></svg>
+              </a>
+            </li>
+          </ul>
+        </details>
+      </li>
+    </ul>
+  </section>
+
+  <!-- RAVE TOTEM -->
+  <section aria-labelledby="totem">
+    <h2 id="totem">Rave Totem</h2>
+    <ul>
+      <li>
+        <a class="link" href="https://www.instagram.com/camp_double_d" target="_blank" rel="noopener">
+          <span class="ico lime"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c0-6 3-9 7-9h3l2-4 4 1-1 4h-3"/><path d="M8 20v-3M13 20v-4"/><circle cx="17.5" cy="9" r=".6" fill="currentColor"/></svg></span>
+          <span class="txt"><span class="t">Dino Dick</span><span class="s">@camp_double_d on Instagram</span></span>
+          <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"/></svg>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <!-- MORE -->
+  <section aria-labelledby="more">
+    <h2 id="more"><span>More Pupifer<sup class="r">®</sup></span></h2>
+    <ul>
+      <li>
+        <a class="link" href="https://island.pastapieces.com/cards/pupifer" target="_blank" rel="noopener">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="m12 8 1.2 2.4 2.6.4-1.9 1.8.5 2.6-2.4-1.3-2.4 1.3.5-2.6-1.9-1.8 2.6-.4z"/></svg></span>
+          <span class="txt"><span class="t">Pupifer<sup class="r">®</sup> Trading Card</span><span class="s">Collect the pup</span></span>
+          <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"/></svg>
+        </a>
+      </li>
+      <li>
+        <a class="link" href="https://radiate.app.link/qA8vLgI5BTb" target="_blank" rel="noopener">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="2"/><path d="M7.8 7.8a6 6 0 0 0 0 8.4M16.2 7.8a6 6 0 0 1 0 8.4M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14"/></svg></span>
+          <span class="txt"><span class="t">Radiate</span><span class="s">Find me at the next show</span></span>
+          <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"/></svg>
+        </a>
+      </li>
+      <li>
+        <a class="link" href="https://www.paypal.com/qrcodes/venmocs/93bec489-0f7a-4b08-a786-b79bb3588115" target="_blank" rel="noopener">
+          <span class="ico lime"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v18M16.5 7.5C16 6 14.3 5 12 5 9.5 5 7.5 6.3 7.5 8.3c0 4.4 9 2.5 9 7 0 2-2 3.7-4.5 3.7-2.5 0-4.3-1.1-4.8-2.8"/></svg></span>
+          <span class="txt"><span class="t">Pay Pupifer<sup class="r">®</sup></span><span class="s">Venmo</span></span>
+          <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"/></svg>
+        </a>
+      </li>
+      <li>
+        <a class="link" href="mailto:pupifer@pupifer.com">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+          <span class="txt"><span class="t">Email Pupifer<sup class="r">®</sup></span><span class="s">pupifer@pupifer.com</span></span>
+          <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"/></svg>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>© 2026 Pupifer's Paddles LLC. All rights reserved.</p>
+    <p class="legal">All content on this site, including the Pupifer<sup class="r">®</sup> logo, photos, artwork and text, is protected by copyright and may not be copied or reused without permission. Pupifer<sup class="r">®</sup> is a registered trademark of Pupifer's Paddles LLC. BAD DOG<sup class="r">®</sup> is a registered trademark of Undefined Charity.</p>
+  </footer>
+</main>
+</body>
+</html>
