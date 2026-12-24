@@ -11,4 +11,4 @@ No build step: the repo root is the site root.
 - Build output directory: `/`
 - Production branch: `main`
 
-Pushing to `main` deploys to production. `_headers` sets security and cache headers.
+The Cloudflare Pages project `pupifer-dog-site` is connected to `Pupifer/pupifer.dog`. Pushing to `main` deploys to production. `_headers` sets security and cache headers.
